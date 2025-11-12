@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Customers</title>
+</head>
+<body>
+    <h1>Customer List</h1>
+    <form method="GET">
+        <input type="text" name="search" placeholder="Search customers...">
+        <button type="submit">Search</button>
+    </form>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Country</th>
+            <th>Contact Number 1</th>
+            <th>Contact Number 2</th>
+        </tr>
+        {% for customer in customers %}
+        <tr>
+            <td>{{ customer.Name }}</td>
+            <td>{{ customer.Email }}</td>
+            <td>{{ customer.Address }}</td>
+            <td>{{ customer.Country }}</td>
+            <td>{{ customer.Contact_number1 }}</td>
+            <td>{{ customer.Contact_number2 }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
